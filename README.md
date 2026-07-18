@@ -19,32 +19,49 @@ I enjoy transforming ideas into functional, accessible, and visually engaging di
 
 ## About Me
 
-```javascript
-const yuhashini = {
-  education: "Diploma in Computer Science",
-  role: "Aspiring Software Developer",
-  interests: [
-    "Web Development",
-    "UI/UX Design",
-    "Artificial Intelligence",
-    "Data Analytics"
-  ],
-  currentlyLearning: [
-    "Java",
-    "Python",
-    "JavaScript",
-    "SQL",
-    "C++",
-    "Web Development"
-  ],
-  goal: "Build meaningful software that solves real-world problems",
-  openTo: [
-    "Collaborations",
-    "Open-source contributions",
-    "Internship opportunities",
-    "Continuous learning"
-  ]
-};
+```python
+class Yuhashini:
+    def __init__(self):
+        self.education = "Diploma in Computer Science"
+        self.role = "Aspiring Software Developer"
+
+        self.interests = [
+            "Web Development",
+            "UI/UX Design",
+            "Artificial Intelligence",
+            "Data Analytics"
+        ]
+
+        self.currently_learning = [
+            "Python",
+            "Java",
+            "JavaScript",
+            "SQL",
+            "C++",
+            "Web Development"
+        ]
+
+        self.goal = (
+            "Build innovative software that solves real-world problems "
+            "while creating intuitive and engaging user experiences."
+        )
+
+        self.open_to = [
+            "Internship Opportunities",
+            "Open Source Contributions",
+            "Collaborations",
+            "Continuous Learning"
+        ]
+
+
+if __name__ == "__main__":
+    me = Yuhashini()
+
+    print("👋 Hello, I'm Yuhashini!")
+    print(f"🎓 {me.education}")
+    print(f"💻 {me.role}")
+    print(f"🚀 Goal: {me.goal}")
+
 ```
 
 I am a Computer Science student with a strong interest in creating software that is both technically reliable and user-friendly.
@@ -62,13 +79,6 @@ My focus is on developing real-world projects that strengthen my programming, pr
 ### Web Development
 
 Building responsive and user-friendly web applications using modern programming tools and technologies.
-
-</td>
-<td width="33%" align="center">
-
-### UI/UX Design
-
-Designing clear, accessible, and visually balanced digital experiences with users at the centre.
 
 </td>
 <td width="33%" align="center">
