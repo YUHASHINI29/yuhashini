@@ -1,21 +1,246 @@
-# 💫 About Me:
-# Hi there! 👋 I'm Yuhashini<br><br>🎓 Diploma in Computer Science Student<br>💻 Passionate about Web Development<br>🌱 Currently learning Java, Python, JavaScript, SQL, and Web Development, C++<br>🚀 Building real-world projects to improve my programming and problem-solving skills<br>📚 Interested in AI  and Data Analytics<br>🎯 Goal: Create software that solves real-world problems.<br><br>📫 Always open to learning, collaborating, and contributing to open-source projects.
+<div align="center">
 
+# Hi, I'm Yuhashini 👋
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/yuhashini2909) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Yuhashini Siva Ampika) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yuhashini2006@gmail.com) 
+### Computer Science Student · Aspiring Software Developer · UI/UX Enthusiast
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=YUHASHINI29&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=YUHASHINI29&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=YUHASHINI29&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p>
+I enjoy transforming ideas into functional, accessible, and visually engaging digital experiences.
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=YUHASHINI29&theme=panda&no-frame=false&no-bg=false&margin-w=4)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20My%20Work-8A2BE2?style=for-the-badge\&logo=netlify\&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/yuhashini-siva-ampika)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://instagram.com/yuhashini2909)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:yuhashini2006@gmail.com)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=YUHASHINI29&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About Me
+
+```javascript
+const yuhashini = {
+  education: "Diploma in Computer Science",
+  role: "Aspiring Software Developer",
+  interests: [
+    "Web Development",
+    "UI/UX Design",
+    "Artificial Intelligence",
+    "Data Analytics"
+  ],
+  currentlyLearning: [
+    "Java",
+    "Python",
+    "JavaScript",
+    "SQL",
+    "C++",
+    "Web Development"
+  ],
+  goal: "Build meaningful software that solves real-world problems",
+  openTo: [
+    "Collaborations",
+    "Open-source contributions",
+    "Internship opportunities",
+    "Continuous learning"
+  ]
+};
+```
+
+I am a Computer Science student with a strong interest in creating software that is both technically reliable and user-friendly.
+
+My focus is on developing real-world projects that strengthen my programming, problem-solving, data analysis, and interface design skills. I am especially interested in understanding how technology, design, and data can work together to produce better digital experiences.
+
+---
+
+## What I Do
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### Web Development
+
+Building responsive and user-friendly web applications using modern programming tools and technologies.
+
+</td>
+<td width="33%" align="center">
+
+### UI/UX Design
+
+Designing clear, accessible, and visually balanced digital experiences with users at the centre.
+
+</td>
+<td width="33%" align="center">
+
+### Data & AI
+
+Exploring data analytics, machine learning, and intelligent solutions for real-world challenges.
+
+</td>
+</tr>
+</table>
+
+---
+
+## Technical Skills
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,js,cpp,cs" alt="Programming Languages"/>
+</p>
+
+### Front-End Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js" alt="Front-End Technologies"/>
+</p>
+
+### Back-End and Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=flask,mysql" alt="Back-End and Database Technologies"/>
+</p>
+
+### Data Analytics and Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=python" alt="Python"/>
+</p>
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-FFFFFF?style=flat-square\&logo=plotly\&logoColor=black)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square\&logo=plotly\&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)
+
+### Tools and Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,netlify" alt="Development Tools"/>
+</p>
+
+![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=flat-square\&logo=cisco\&logoColor=white)
+
+---
+
+## Current Focus
+
+* Developing practical web-based projects
+* Improving my UI/UX design process
+* Strengthening my Java, Python, JavaScript, SQL, and C++ skills
+* Learning more about machine learning and data analytics
+* Contributing to open-source projects
+* Building a strong and meaningful project portfolio
+
+---
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### Project One
+
+A responsive web application designed to solve a practical user problem.
+
+**Focus:** Web Development · UI/UX · Responsive Design
+
+[View Repository](#)
+
+</td>
+<td width="50%">
+
+### Project Two
+
+A data analytics project that transforms raw information into useful visual insights.
+
+**Focus:** Python · Pandas · Data Visualisation
+
+[View Repository](#)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### Project Three
+
+A machine-learning project developed to explore predictions and intelligent decision-making.
+
+**Focus:** Python · scikit-learn · Machine Learning
+
+[View Repository](#)
+
+</td>
+<td width="50%">
+
+### Project Four
+
+A user-centred interface concept focused on usability, accessibility, and clean visual design.
+
+**Focus:** UI/UX · Prototyping · User Experience
+
+[View Repository](#)
+
+</td>
+</tr>
+</table>
+
+---
+
+## GitHub Overview
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=YUHASHINI29&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Yuhashini's GitHub Statistics"/>
+
+<img width="49%" src="https://streak-stats.demolab.com/?user=YUHASHINI29&theme=tokyonight&hide_border=true" alt="Yuhashini's GitHub Streak"/>
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=YUHASHINI29&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Yuhashini's Most Used Languages"/>
+
+</div>
+
+---
+
+## GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YUHASHINI29&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies"/>
+
+</div>
+
+---
+
+## My Design Philosophy
+
+> Good technology should not only work well—it should also feel simple, intuitive, and meaningful to the people using it.
+
+I aim to build digital products that combine:
+
+`Functionality` · `Usability` · `Accessibility` · `Creativity` · `Problem-Solving`
+
+---
+
+## Let’s Connect
+
+I am always open to learning from others, collaborating on meaningful projects, contributing to open-source communities, and exploring opportunities in software development, UI/UX design, artificial intelligence, and data analytics.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/Let's%20Connect-LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/yuhashini-siva-ampika)
+[![Email](https://img.shields.io/badge/Send%20Me%20An%20Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:yuhashini2006@gmail.com)
+
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=YUHASHINI29\&label=Profile%20Views\&color=8A2BE2\&style=flat-square)
+
+### “Design with empathy. Develop with purpose. Learn without limits.”
+
+</div>
+
+
