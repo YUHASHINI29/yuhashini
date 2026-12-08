@@ -35,13 +35,17 @@ I enjoy transforming ideas into functional, accessible, and visually engaging di
 class Yuhashini:
     def __init__(self):
         self.education = "Diploma in Computer Science"
-        self.role = "Freelance Web Developer"
+        self.cgpa = 3.80
+        self.role = "Student & Freelance Web Developer"
+        self.tech_stack = [
+            "JavaScript", "HTML/CSS", "Python", "Java" "SQL", "C++"
+            "Supabase", "Firebase", "PostgreSQL", "Gemini API"
 
         self.interests = [
             "Web Development",
-            "UI/UX Design",
             "Artificial Intelligence",
             "Data Analytics"
+            "Software Testing"
         ]
 
         self.currently_learning = [
@@ -60,8 +64,6 @@ class Yuhashini:
 
         self.open_to = [
             "Internship Opportunities",
-            "Open Source Contributions",
-            "Collaborations",
             "Continuous Learning"
         ]
 
