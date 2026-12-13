@@ -14,10 +14,10 @@ I enjoy transforming ideas into functional, accessible, and visually engaging di
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_My_Work-2563EB?style=for-the-badge&logo=netlify&logoColor=white)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_My_Work-2563EB?style=for-the-badge&logo=netlify&logoColor=white)](https://yuhashini-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0EA5E9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuhashini-siva-ampika)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/yuhashini2909)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EC4899?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yuhashini2006@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EC4899?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yuhashini29@gmail.com)
 
 <br>
 
@@ -182,73 +182,6 @@ Exploring data analytics, machine learning, and intelligent solutions for real-w
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=6,11,20"/>
 
-## 🌌 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Project One
-
-A responsive web application designed to solve a practical user problem.
-
-**Focus:**
-`Web Development` · `UI/UX` · `Responsive Design`
-
-<br>
-
-[![View Repository](https://img.shields.io/badge/View_Repository-8A2BE2?style=for-the-badge\&logo=github\&logoColor=white)](#)
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Project Two
-
-A data analytics project that transforms raw information into useful visual insights.
-
-**Focus:**
-`Python` · `Pandas` · `Data Visualisation`
-
-<br>
-
-[![View Repository](https://img.shields.io/badge/View_Repository-00BFFF?style=for-the-badge\&logo=github\&logoColor=white)](#)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 Project Three
-
-A machine-learning project developed to explore predictions and intelligent decision-making.
-
-**Focus:**
-`Python` · `scikit-learn` · `Machine Learning`
-
-<br>
-
-[![View Repository](https://img.shields.io/badge/View_Repository-FF00C8?style=for-the-badge\&logo=github\&logoColor=white)](#)
-
-</td>
-<td width="50%" valign="top">
-
-### 🎨 Project Four
-
-A user-centred interface concept focused on usability, accessibility, and clean visual design.
-
-**Focus:**
-`UI/UX` · `Prototyping` · `User Experience`
-
-<br>
-
-[![View Repository](https://img.shields.io/badge/View_Repository-00F5D4?style=for-the-badge\&logo=github\&logoColor=black)](#)
-
-</td>
-</tr>
-</table>
-
-<br>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=6,11,20"/>
 
@@ -315,7 +248,7 @@ I am always open to learning from others, collaborating on meaningful projects, 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect-LinkedIn-00BFFF?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/yuhashini-siva-ampika)
-[![Email](https://img.shields.io/badge/Send_Me_An_Email-FF355E?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:yuhashini2006@gmail.com)
+[![Email](https://img.shields.io/badge/Send_Me_An_Email-FF355E?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:yuhashini29@gmail.com)
 [![Instagram](https://img.shields.io/badge/Follow_Me-Instagram-FF00C8?style=for-the-badge\&logo=instagram\&logoColor=white)](https://instagram.com/yuhashini2909)
 
 <br><br>
